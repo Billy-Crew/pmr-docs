@@ -1,6 +1,6 @@
 # PMR Control 관제
 
-**Kuanta Control**은 다수의 PMR 노드를 한 화면에서 관제하는 시스템입니다. 각 노드는 **RESTful API를 기본 제공**하며, Control은 이 API 기반으로 동작합니다.
+**Kuanta Control**은 다수의 PMR 노드를 한 화면에서 관제하는 시스템입니다. RESTful API는 PMR 노드 프로세스 자체에 내장된 것이 아니라, 각 워킹 노드에 사이드카로 배치되는 별도의 경량 관리 에이전트(`pmr-node-agent`, OpenResty/Lapis 기반)가 제공하며, Control과 자동화 도구는 이 API 기반으로 동작합니다.
 
 <figure>
 <svg width="800" height="190" viewBox="0 0 800 190" xmlns="http://www.w3.org/2000/svg" font-family="sans-serif">
@@ -24,7 +24,7 @@
   <line class="dg-arrow-stage" x1="465" y1="78" x2="698" y2="124" stroke="#0a4fa8" stroke-width="1.4" marker-end="url(#a6)"/>
   <text class="dg-tx-stage" x="510" y="105" font-size="11" fill="#0a4fa8">RESTful API</text>
 </svg>
-<figcaption>그림 7. 각 PMR 노드의 RESTful API를 통한 멀티 서버 관제</figcaption>
+<figcaption>그림 7. 각 워킹 노드의 관리 에이전트 RESTful API를 통한 멀티 서버 관제</figcaption>
 </figure>
 
 ## 주요 화면과 기능
@@ -54,4 +54,4 @@
 - 정의되지 않은 Raw 메시지 조회 (Not Defined)
 
 !!! note "API-first"
-    Control의 모든 기능은 노드의 RESTful API 위에 구현되어 있으므로, 동일 API로 사내 관제·자동화 도구를 직접 연동할 수 있습니다.
+    Control의 모든 기능은 각 워킹 노드 관리 에이전트의 RESTful API 위에 구현되어 있으므로, 동일 API로 사내 관제·자동화 도구를 직접 연동할 수 있습니다. (AI-READY &amp; PBLOCK 프리뷰의 노드 에이전트 구조는 [노드 에이전트](33_노드-에이전트.md) 참조)
