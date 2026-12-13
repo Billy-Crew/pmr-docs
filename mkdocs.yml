@@ -74,6 +74,15 @@ nav:
   - 부록:
       - PMR vs 범용 메시지 브로커: 24_PMR-vs-범용-메시지-브로커.md
       - FAQ: 25_FAQ.md
+  - AI-READY & PBLOCK (preview):
+      - 개요: 26_PBLOCK-개요.md
+      - 격리 샌드박스: 27_격리-샌드박스.md
+      - 테스트 러너: 28_테스트-러너.md
+      - 블록·엣지 모델 / 정준 JSON: 29_블록-엣지-모델.md
+      - 절차 카탈로그: 30_절차-카탈로그.md
+      - 변경 수명주기: 31_변경-수명주기.md
+      - 새 도메인 만들기: 32_새-도메인-만들기.md
+      - 노드 에이전트: 33_노드-에이전트.md
 
 markdown_extensions:
   - admonition
