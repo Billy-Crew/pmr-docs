@@ -49,6 +49,7 @@ nav:
       - 비동기 RR 중계: case_비동기-rr-중계.md
       - 시세 구독 fanout: case_시세-구독-fanout.md
       - JSON Procedure 서버: case_jsonp-서버.md
+  - 경계와 한계: usage_경계와-한계.md
 
 markdown_extensions:
   - admonition
