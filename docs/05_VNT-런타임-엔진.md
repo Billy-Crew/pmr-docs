@@ -1,6 +1,6 @@
 # VNT 런타임 엔진
 
-**VNT(eVeNT)**는 PMR의 코어 엔진입니다. libevent/libuv 계열의 검증된 비동기 이벤트 루프에 LuaJIT 2.1 JIT 컴파일러를 결합한 구조로, 한 문장으로 **"Node.js like, but Lua"**입니다.
+**VNT**는 PMR의 코어 엔진입니다. libevent/libuv 계열 비동기 이벤트 루프에 LuaJIT 2.1 JIT 컴파일러를 결합한 구조로, 한 문장으로 **"Node.js like, but Lua"**입니다.
 
 ## 비동기 이벤트 루프
 
@@ -89,4 +89,4 @@ VNT는 Node.js와 같은 "이벤트 루프 + 웹 스크립트" 패러다임을 �
 
 ## 제품군에서의 위치
 
-VNT는 PMR뿐 아니라 통합시세 엔진 **KQP**, 프로그래머블 OMS **POMS**, AI 기반 슬리피지 최적화 **DeepVWAP(AI-OMS)**의 공통 기반 기술입니다.
+VNT는 PMR뿐 아니라 통합시세 엔진 **KQP**, 프로그래머블 OMS **POMS**, AI 기반 슬리피지 최적화 **DeepVWAP**의 공통 기반 기술입니다.

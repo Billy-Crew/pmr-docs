@@ -51,7 +51,7 @@ nav:
       - VNT 런타임 엔진: 05_VNT-런타임-엔진.md
       - 레이아웃과 토픽: 06_레이아웃과-토픽.md
       - 액션 파이프라인: 07_액션-파이프라인.md
-      - 룰 (Rules): 08_룰-Rules.md
+      - 룰: 08_룰-Rules.md
       - Bolt-Log와 리플레이: 09_Bolt-Log와-리플레이.md
   - 프로그래밍 가이드:
       - Moonscript 기초: 10_Moonscript-기초.md
@@ -62,8 +62,8 @@ nav:
       - 액션 목록: 14_액션-목록.md
       - PROUTE 상세: 15_PROUTE-상세.md
   - 운영:
-      - 무중단 배포 (Hot-Reload): 16_무중단-배포-Hot-Reload.md
-      - PMR Control 관제: 17_PMR-Control-관제.md
+      - 무중단 배포: 16_무중단-배포-Hot-Reload.md
+      - PMR 관제: 17_PMR-Control-관제.md
       - Watch List 모니터링: 18_Watch-List-모니터링.md
       - 메시지 검색과 리플레이: 19_메시지-검색과-리플레이.md
   - 적용 사례 & 패턴:
@@ -74,11 +74,11 @@ nav:
   - 부록:
       - PMR vs 범용 메시지 브로커: 24_PMR-vs-범용-메시지-브로커.md
       - FAQ: 25_FAQ.md
-  - AI-READY & PBLOCK (preview):
+  - AI-READY & PBLOCK:
       - 개요: 26_PBLOCK-개요.md
       - 격리 샌드박스: 27_격리-샌드박스.md
       - 테스트 러너: 28_테스트-러너.md
-      - 블록·엣지 모델 / 정준 JSON: 29_블록-엣지-모델.md
+      - 블록·엣지 모델: 29_블록-엣지-모델.md
       - 절차 카탈로그: 30_절차-카탈로그.md
       - 변경 수명주기: 31_변경-수명주기.md
       - 새 도메인 만들기: 32_새-도메인-만들기.md

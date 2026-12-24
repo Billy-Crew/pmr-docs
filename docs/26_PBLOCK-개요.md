@@ -1,15 +1,15 @@
-# AI-READY & PBLOCK (preview) 개요
+# AI-READY & PBLOCK 개요
 
-!!! info "배포 상태 (Preview)"
-    **AI-READY / PBLOCK (preview)** — `ai-ready` / `pblock` 브랜치에서 개발·검증 중이며, 아직 `main` 정식 릴리스에는 포함되지 않았습니다.
+!!! info "배포 상태"
+    `ai-ready` / `pblock` 브랜치에서 개발·검증 중이며, 아직 `main` 정식 릴리스에는 포함되지 않았습니다.
 
 ## 1. 목적
 
-**PBLOCK (가칭)**은 기존 시세 중계 엔진(내부 명칭 **PMR** / VNT)을 **엔진 코드 수정 없이** AI 에이전트와 운영자가 안전하게 조회·검증·조합할 수 있는 **AI-Ready 마이크로 TP-Monitor**로 확장하는 기반 레이어입니다.
+가칭 **PBLOCK**은 기존 시세 중계 엔진 **PMR** / VNT를 **엔진 코드 수정 없이** AI 에이전트와 운영자가 안전하게 조회·검증·조합할 수 있는 **AI-Ready 마이크로 TP-Monitor**로 확장하는 기반 레이어입니다.
 
-- **엔진 불변 (Zero Engine Changes)**: 기존 VNT/PMR 런타임 코드와 운영 `cfg/`는 변경하지 않습니다. 모든 도구는 `airdy/` 사이드카와 별도 `pmr-node-agent`에서 동작합니다.
-- **레이아웃 = 도메인 (Layout-Driven)**: 메시지 흐름과 처리 토폴로지를 코드에 하드코딩하지 않고 `cfg/layouts/<DOMAIN>.moon`에 선언합니다.
-- **라이브 무영향 격리**: 모든 실행·검증·테스트는 OS 네임스페이스(`user`+`net`+`ipc`+`mount`) 샌드박스 내부에서만 수행됩니다.
+- **엔진 불변**: 기존 VNT/PMR 런타임 코드와 운영 `cfg/`는 변경하지 않습니다. 모든 도구는 `airdy/` 사이드카와 별도 `pmr-node-agent`에서 동작합니다.
+- **레이아웃 = 도메인**: 메시지 흐름과 처리 토폴로지를 코드에 하드코딩하지 않고 `cfg/layouts/<DOMAIN>.moon`에 선언합니다.
+- **라이브 무영향 격리**: 모든 실행·검증·테스트는 `user`+`net`+`ipc`+`mount` OS 네임스페이스 샌드박스 내부에서만 수행됩니다.
 
 ## 2. 계층 구조
 
